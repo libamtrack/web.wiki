@@ -14,12 +14,12 @@ git log
 
 Pull the newest version. This needs to be done while being inside `library` directory, in order to get the newest version of the submodule repo.
 If you type `git pull` in the main directory only the main repo will be updated.
-```
+```bash
 git pull
 ```
 
 Push the changes to the remote repo:
-```
+```bash
 cd ..
 git add library
 git commit -m "submodule bump"
@@ -28,4 +28,16 @@ git push
 
 # Deployment on gitpod
 
+GSL static libraries should be already compiled (their compilation is time-consuming) and copied to `library/distributions/JavaScript/`.
+There is no need to recompile them every time.
+
+Set up emsdk:
+```bash
+source $HOME/emsdk/emsdk_env.sh
+emcc --version
+```
+
+Compile wasm files:
+```bash
+```
 
