@@ -39,5 +39,20 @@ emcc --version
 
 Compile wasm files:
 ```bash
+cd library/distributions/JavaScript && GSL_INCLUDE_DIRS=$HOME/usr/include GSL_LIBRARY=$HOME/usr/lib/libgsl.a GSL_CBLAS_LIBRARY=$HOME/usr/lib/libgslcblas.a  ./compile_to_js.sh && cd -
 ```
 
+Copy generated files into the proper place:
+```bash
+cp library/distributions/JavaScript/output/libat.wasm src/
+cp library/distributions/JavaScript/output/libat.js src/
+mkdir -p src/static/js
+cp library/distributions/JavaScript/output/libat.wasm src/static/js/
+cp library/distributions/JavaScript/output/libat.js src/static/js/
+```
+
+Compile NPM modules and start the server:
+```bash
+npm install
+npm run start
+```
