@@ -1,4 +1,4 @@
-# Link to libamtrack core library
+# Link to the libamtrack core library
 
 * shallow copy of `master` branch from https://github.com/libamtrack/library
 * configuration https://github.com/libamtrack/web/blob/master/.gitmodules
@@ -25,5 +25,7 @@ git add library
 git commit -m "submodule bump"
 git push
 ```
+
+# Deployment on gitpod
 
 
