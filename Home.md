@@ -2,7 +2,7 @@
 
 * shallow copy of `master` branch from https://github.com/libamtrack/library
 * configuration https://github.com/libamtrack/web/blob/master/.gitmodules
-* dependabot updating the link weekly: https://github.com/libamtrack/web/blob/master/.github/dependabot.yml#L10
+* dependabot updating the link daily: https://github.com/libamtrack/web/blob/master/.github/dependabot.yml#L10
 
 In order to bump the link manually follow these steps:
 
