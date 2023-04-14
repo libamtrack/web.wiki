@@ -12,10 +12,10 @@ cd library
 git log
 ```
 
-Pull the newest version. This needs to be done while being inside `library` directory, in order to get the newest version of the submodule repo.
-If you type `git pull` in the main directory only the main repo will be updated.
+If you simply type `git pull` in the main directory only the main repo will be updated.
+To update the submodule, go to the root of your repository and run the following command:
 ```bash
-git pull
+git submodule update --remote
 ```
 
 Push the changes to the remote repo:
